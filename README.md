@@ -1,0 +1,92 @@
+# APEX GP 2026 · 非官方 F1 3D 浏览器赛车游戏
+
+一个打开即玩的 3D 方程式赛车游戏：**25 条真实赛道轮廓**、10 支虚构车队 / 19 名 AI 车手、六套玩家涂装、大奖赛（发车格 → 五灯起步 → 完整比赛）与计时赛两种模式，以及动态天气、昼夜与 ERS / DRS 系统。
+
+> 非官方同人概念作品，与 Formula 1、FIA 及任何车队、厂商无关；所有车队、车手与涂装均为虚构。
+
+![赛道选择](https://aka.doubaocdn.com/s/ET4y9Cwlwr)
+
+## 立即开玩
+
+- **在线试玩（GitHub Pages）**：<https://klein-moretti49.github.io/apex-gp-2026/>（由本仓库的 [Pages 工作流](.github/workflows/pages.yml) 自动发布）。
+- **在线试玩（豆包网页版）**：<https://4ms7ytg7h7fku.doubao.link/app/app_17m9xsqew7m>
+- **本地运行**：下载单文件 [`index.html`](https://aka.doubaocdn.com/s/3f1MiSWZbd) 后双击即可，约 0.95 MB，three.js、样式与 25 条赛道数据全部内联，无需服务器、无需联网。
+- 低配设备或核显可附加 `?low=1`（如 `index.html?low=1`）：关闭抗锯齿与阴影并降低渲染分辨率。游戏也会自动检测帧率，低于 40 fps 时自动降低画质。
+- 手机端提供触屏方向、油门、刹车、ERS 与视角 / 复位按键，界面自适应竖屏。
+
+## 操作
+
+| 按键 | 功能 |
+| --- | --- |
+| `W` / `↑` | 油门（起步时控制引擎转速） |
+| `S` / `↓` | 刹车；静止时挂倒挡 |
+| `A` `D` / `←` `→` | 转向 |
+| `E`（或 `Shift`） | ERS 电能加速（每圈有固定电量，可回收） |
+| `C` | 切换视角：车载追随 / T-Cam / 座舱 |
+| `R` | 回到赛道 |
+| `Esc` / `P` | 暂停 / 继续 |
+| `M` | 静音 |
+
+## 玩法
+
+- **大奖赛（GP）**：从五灯起步，与 19 名 AI 车手同场竞速（三档 AI 难度：新秀 / 职业 / 传奇）。默认以中游位置发车，可选 3 / 5 / 8 圈。发车格、DRS 区、维修区墙面、赛道边界判罚（切弯警告、单圈作废）与比赛成绩结算齐全。
+- **计时赛（TA）**：单车刷圈，3 圈内取最快圈速，金 / 银 / 铜牌分别对应理想圈速的 109% / 116% / 127%。
+- **天气**：干地与湿地任选；湿地抓地力大幅下降，AI 也会放慢节奏。雨天有雨幕、雾气与湿滑路面反光。
+- **纪录**：每个赛道、模式、天气组合的最佳圈速保存在浏览器 `localStorage`（键 `apexgp2026.best.v1`）。
+- **驾驶物理**：抓地力与侧滑、随速度变化的转向能力、下压力带来的高速弯能力、空气阻力、引擎功率曲线、刹车距离、出界降速、草地 / 缓冲区抓地力衰减等均由自研物理模拟驱动，纯 JavaScript + Three.js 实现。
+
+## 25 条赛道
+
+2026 赛季实际 23 站 + 原定巴林（Sakhir）与沙特（Jeddah），共 25 条真实赛道轮廓（米制等距重采样 720 点）：
+
+| 区域 | 赛道 |
+| --- | --- |
+| 大洋洲 | 墨尔本 Albert Park |
+| 亚洲 | 上海、铃鹿、雪邦、新加坡 Marina Bay |
+| 中东 | 萨基尔、吉达、卢赛尔、阿布扎比 Yas Marina |
+| 欧洲 | 蒙特卡洛、巴塞罗那、施皮尔贝格 Red Bull Ring、银石、斯帕、布达佩斯、赞德沃特、蒙扎、马德里、巴库 |
+| 美洲 | 迈阿密、蒙特利尔、奥斯汀、墨西哥城、圣保罗 Interlagos、拉斯维加斯 |
+
+每条赛道都依据真实轮廓生成，带有各自的长度、弯道数、宽度、缓冲区宽度、主题景观与光照氛围（如蒙扎的树林公园、新加坡与拉斯维加斯的夜景霓虹、斯帕的阿登森林阴雨、阿布扎比的黄昏码头等）。
+
+> 说明：F1 官方此前公布的 2026 赛历为 24 站，随后调整为 23 站（巴林大奖赛移师雪邦，沙特站取消）。为保证“全赛道”完整，游戏同时保留了原定 Sakhir 与 Jeddah 供自由选择，两条在菜单中标注为“经典”。
+
+![五灯起步](https://aka.doubaocdn.com/s/FS73Tta3se)
+![蒙扎追逐视角](https://aka.doubaocdn.com/s/kuko2jGtoR)
+![蒙扎座舱视角](https://aka.doubaocdn.com/s/l161svFKXq)
+![新加坡夜赛](https://aka.doubaocdn.com/s/wx2UUygOQ3)
+![拉斯维加斯夜赛](https://aka.doubaocdn.com/s/twgwVpyWV7)
+
+<p>
+  <img src="https://aka.doubaocdn.com/s/RDs8xUkxtm" width="300" alt="手机端赛道选择">
+  <img src="https://aka.doubaocdn.com/s/JI2UwE1uQX" width="300" alt="手机端比赛画面">
+</p>
+
+## 技术栈与构建
+
+- 渲染：Three.js r169（WebGL），自研赛道 / 环境 / 车辆程序化建模，无外部贴图与模型资源。
+- 音频：Web Audio API 实时合成引擎声、风噪、换挡、路肩颠簸与碰撞音效（无外部音频文件）。
+- 打包：源码采用模块化结构（`main.js` / `sim.js` / `track.js` / `environment.js` / `cars.js` / `audio.js` / `style.css`），由 esbuild 压缩为 IIFE 并内联 CSS、JS 与 25 条赛道数据，输出单个自包含的 `index.html`（约 0.95 MB）。
+- 自动化验证：Playwright 主流程回归 35 项全部通过（菜单筛选、选赛道、换涂装、起步、自动驾驶 25 秒 0 离轨、DRS / ERS、暂停、三档视角、复位、完整 GP 与 TA、结算、本地纪录、出界判罚、湿地、再战等）；25 条赛道逐条建场景 + 自动驾驶冒烟测试全部通过。
+
+```
+index.html                 单文件可玩版本（由仓库 Pages 工作流获取并发布）
+.github/workflows/pages.yml GitHub Pages 自动部署
+src/ ...                   模块化源码（随构建产物交付）
+scripts/                   构建与回归测试脚本
+data/circuits/             原始赛道 GeoJSON（bacinger/f1-circuits）
+screenshots/               截图
+```
+
+## 已知限制
+
+- 这是浏览器端的轻型街机化模拟，物理与 AI 追求“好开、有竞争感、像那么回事”，并非官方级别的硬核模拟器；AI 完赛差距为按终点线位置的估算值。
+- 无头浏览器 / 纯软件渲染环境帧率很低属于正常现象，真实 GPU 设备下可流畅运行。
+- 音频由代码实时合成，未使用真实录音采样。
+
+## 许可与致谢
+
+本项目代码以 MIT License 发布，详见 [LICENSE](LICENSE)。第三方组件与数据许可见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+
+- [three.js](https://threejs.org/) — MIT License, © 2010-2024 three.js authors
+- 赛道轮廓数据：`bacinger/f1-circuits`（MIT License, © 2019-2025 Tomislav Bacinger）—— `Circuit geometry adapted from bacinger/f1-circuits (MIT License, (c) 2019-2025 Tomislav Bacinger). Normalised to metres.`
