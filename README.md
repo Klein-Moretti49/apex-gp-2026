@@ -8,8 +8,8 @@
 
 ## 立即开玩
 
-- **在线试玩（GitHub Pages）**：<https://klein-moretti49.github.io/apex-gp-2026/>（由本仓库的 [Pages 工作流](.github/workflows/pages.yml) 自动发布）。
-- **在线试玩（豆包网页版）**：<https://4ms7ytg7h7fku.doubao.link/app/app_17m9xsqew7m>
+- **在线试玩（豆包网页版，即点即玩）**：<https://4ms7ytg7h7fku.doubao.link/app/app_17m9xsqew7m>
+- **在线试玩（GitHub Pages）**：<https://klein-moretti49.github.io/apex-gp-2026/> — 仓库管理员在 Settings → Pages 把 Source 设为 “GitHub Actions”（或手动运行一次 [Pages 工作流](.github/workflows/pages.yml) 并批准启用）后即可生效；工作流会自动拉取最新的单文件构建并发布。
 - **本地运行**：下载单文件 [`index.html`](https://aka.doubaocdn.com/s/3f1MiSWZbd) 后双击即可，约 0.95 MB，three.js、样式与 25 条赛道数据全部内联，无需服务器、无需联网。
 - 低配设备或核显可附加 `?low=1`（如 `index.html?low=1`）：关闭抗锯齿与阴影并降低渲染分辨率。游戏也会自动检测帧率，低于 40 fps 时自动降低画质。
 - 手机端提供触屏方向、油门、刹车、ERS 与视角 / 复位按键，界面自适应竖屏。
