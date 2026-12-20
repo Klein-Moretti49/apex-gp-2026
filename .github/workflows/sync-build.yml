@@ -1,4 +1,4 @@
-name: Sync playable build into repository  # route-assist + reverse update
+name: Sync playable build into repository  # route-assist + reverse update (v2)
 
 on:
   push:
