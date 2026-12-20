@@ -1,5 +1,4 @@
-# Syncs the CDN-hosted single-file build and screenshots into the repo
-name: Sync playable build into repository
+name: Sync playable build into repository  # route-assist + reverse update
 
 on:
   push:
@@ -19,7 +18,7 @@ jobs:
       - name: Fetch single-file build and screenshots
         run: |
           set -euo pipefail
-          curl -fsSL --retry 3 "https://aka.doubaocdn.com/s/nbXKPiqU0U" -o index.html
+          curl -fsSL --retry 3 "https://aka.doubaocdn.com/s/KmfOmpJjug" -o index.html
           test "$(wc -c < index.html)" -gt 900000
           mkdir -p screenshots
           curl -fsSL --retry 3 "https://aka.doubaocdn.com/s/IoQPtxoxok" -o screenshots/menu_1440.png
@@ -32,6 +31,15 @@ jobs:
           curl -fsSL --retry 3 "https://aka.doubaocdn.com/s/aUjyf4jsmu" -o screenshots/menu_mobile.png
           curl -fsSL --retry 3 "https://aka.doubaocdn.com/s/ySN381wQzq" -o screenshots/race_mobile.png
           curl -fsSL --retry 3 "https://aka.doubaocdn.com/s/biAiIxpgh9" -o screenshots/race_mobile_cockpit.png
+          curl -fsSL --retry 3 "https://aka.doubaocdn.com/s/Qe4uJaVUUC" -o screenshots/grid_bigmap_monza.png
+          curl -fsSL --retry 3 "https://aka.doubaocdn.com/s/i9QWiVCxfb" -o screenshots/race_line_chase.png
+          curl -fsSL --retry 3 "https://aka.doubaocdn.com/s/MTcIiMbJri" -o screenshots/race_line_cockpit.png
+          curl -fsSL --retry 3 "https://aka.doubaocdn.com/s/lkUU7vCZuB" -o screenshots/race_bigmap_open.png
+          curl -fsSL --retry 3 "https://aka.doubaocdn.com/s/fb6Wg5z0rr" -o screenshots/race_monaco_line.png
+          curl -fsSL --retry 3 "https://aka.doubaocdn.com/s/W2A8zqUWv5" -o screenshots/race_reverse.png
+          curl -fsSL --retry 3 "https://aka.doubaocdn.com/s/P7UVVMhJUt" -o screenshots/mobile_grid_bigmap.png
+          curl -fsSL --retry 3 "https://aka.doubaocdn.com/s/0yMAldaA8t" -o screenshots/mobile_line_chase.png
+          curl -fsSL --retry 3 "https://aka.doubaocdn.com/s/6m4bIEisL6" -o screenshots/mobile_bigmap.png
           ls -la index.html screenshots
       - name: Commit synced files
         run: |
