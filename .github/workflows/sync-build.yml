@@ -18,17 +18,19 @@ jobs:
       - name: Fetch single-file build and screenshots
         run: |
           set -euo pipefail
-          curl -fsSL --retry 3 "https://aka.doubaocdn.com/s/3f1MiSWZbd" -o index.html
+          curl -fsSL --retry 3 "https://aka.doubaocdn.com/s/nbXKPiqU0U" -o index.html
           test "$(wc -c < index.html)" -gt 900000
           mkdir -p screenshots
-          curl -fsSL --retry 3 "https://aka.doubaocdn.com/s/ET4y9Cwlwr" -o screenshots/menu_1440.png
-          curl -fsSL --retry 3 "https://aka.doubaocdn.com/s/FS73Tta3se" -o screenshots/lights.png
-          curl -fsSL --retry 3 "https://aka.doubaocdn.com/s/kuko2jGtoR" -o screenshots/race_monza_chase.png
-          curl -fsSL --retry 3 "https://aka.doubaocdn.com/s/l161svFKXq" -o screenshots/race_monza_cockpit.png
-          curl -fsSL --retry 3 "https://aka.doubaocdn.com/s/wx2UUygOQ3" -o screenshots/race_singapore_night.png
-          curl -fsSL --retry 3 "https://aka.doubaocdn.com/s/twgwVpyWV7" -o screenshots/race_vegas_night.png
-          curl -fsSL --retry 3 "https://aka.doubaocdn.com/s/RDs8xUkxtm" -o screenshots/menu_mobile.png
-          curl -fsSL --retry 3 "https://aka.doubaocdn.com/s/JI2UwE1uQX" -o screenshots/race_mobile.png
+          curl -fsSL --retry 3 "https://aka.doubaocdn.com/s/IoQPtxoxok" -o screenshots/menu_1440.png
+          curl -fsSL --retry 3 "https://aka.doubaocdn.com/s/fkjVREuPl1" -o screenshots/lights.png
+          curl -fsSL --retry 3 "https://aka.doubaocdn.com/s/rkkJopScFz" -o screenshots/race_monza_chase.png
+          curl -fsSL --retry 3 "https://aka.doubaocdn.com/s/9zXYO6bKG5" -o screenshots/race_monza_cockpit.png
+          curl -fsSL --retry 3 "https://aka.doubaocdn.com/s/jL1JEEb5os" -o screenshots/race_monza_cockpit_turn.png
+          curl -fsSL --retry 3 "https://aka.doubaocdn.com/s/BqhgnJEIvZ" -o screenshots/race_singapore_night.png
+          curl -fsSL --retry 3 "https://aka.doubaocdn.com/s/oy4X7gJDgZ" -o screenshots/race_vegas_night.png
+          curl -fsSL --retry 3 "https://aka.doubaocdn.com/s/aUjyf4jsmu" -o screenshots/menu_mobile.png
+          curl -fsSL --retry 3 "https://aka.doubaocdn.com/s/ySN381wQzq" -o screenshots/race_mobile.png
+          curl -fsSL --retry 3 "https://aka.doubaocdn.com/s/biAiIxpgh9" -o screenshots/race_mobile_cockpit.png
           ls -la index.html screenshots
       - name: Commit synced files
         run: |

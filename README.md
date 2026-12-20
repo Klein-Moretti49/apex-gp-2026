@@ -4,15 +4,16 @@
 
 > 非官方同人概念作品，与 Formula 1、FIA 及任何车队、厂商无关；所有车队、车手与涂装均为虚构。
 
-![赛道选择](https://aka.doubaocdn.com/s/ET4y9Cwlwr)
+![赛道选择](https://aka.doubaocdn.com/s/IoQPtxoxok)
 
 ## 立即开玩
 
 - **在线试玩（豆包网页版，即点即玩）**：<https://4ms7ytg7h7fku.doubao.link/app/app_17m9xsqew7m>
 - **在线试玩（GitHub Pages）**：<https://klein-moretti49.github.io/apex-gp-2026/> — 仓库管理员在 Settings → Pages 把 Source 设为 “GitHub Actions”（或手动运行一次 [Pages 工作流](.github/workflows/pages.yml) 并批准启用）后即可生效；工作流会自动拉取最新的单文件构建并发布。
-- **本地运行**：下载单文件 [`index.html`](https://aka.doubaocdn.com/s/3f1MiSWZbd) 后双击即可，约 0.95 MB，three.js、样式与 25 条赛道数据全部内联，无需服务器、无需联网。
+- **本地运行**：下载单文件 [`index.html`](https://aka.doubaocdn.com/s/nbXKPiqU0U) 后双击即可，约 0.95 MB，three.js、样式与 25 条赛道数据全部内联，无需服务器、无需联网。
 - 低配设备或核显可附加 `?low=1`（如 `index.html?low=1`）：关闭抗锯齿与阴影并降低渲染分辨率。游戏也会自动检测帧率，低于 40 fps 时自动降低画质。
-- 手机端提供触屏方向、油门、刹车、ERS 与视角 / 复位按键，界面自适应竖屏。
+- 手机端提供**可拖拽旋转的 F1 方向盘控件**（转动多少、赛车就转向多少，松手自动回正）、油门、刹车、ERS 与视角 / 复位按键，界面自适应竖屏。
+- 座舱视角为真实驾驶员眼位：可见 Halo 光环与中央支柱、3D 方向盘（随转向转动，顶部换挡灯随机转速点亮，中央遥测屏实时显示圈速 / 档位 / 车速）和戴手套的双手，后视镜镜片朝向驾驶员。
 
 ## 操作
 
@@ -22,7 +23,8 @@
 | `S` / `↓` | 刹车；静止时挂倒挡 |
 | `A` `D` / `←` `→` | 转向 |
 | `E`（或 `Shift`） | ERS 电能加速（每圈有固定电量，可回收） |
-| `C` | 切换视角：车载追随 / T-Cam / 座舱 |
+| `C` | 切换视角：车载追随 / T-Cam / 真实座舱（3D 方向盘 + 手套 + Halo） |
+| 手机端左下角方向盘 | 按住并顺 / 逆时针拖动来转向（模拟量），松手自动回正；键盘 `A` `D` 时它也会跟着转 |
 | `R` | 回到赛道 |
 | `Esc` / `P` | 暂停 / 继续 |
 | `M` | 静音 |
@@ -44,22 +46,24 @@
 | 大洋洲 | 墨尔本 Albert Park |
 | 亚洲 | 上海、铃鹿、雪邦、新加坡 Marina Bay |
 | 中东 | 萨基尔、吉达、卢赛尔、阿布扎比 Yas Marina |
-| 欧洲 | 蒙特卡洛、巴塞罗那、施皮尔贝格 Red Bull Ring、银石、斯帕、布达佩斯、赞德沃特、蒙扎、马德里、巴库 |
+| 欧洲 | 摩纳哥（蒙特卡洛街道赛道）、巴塞罗那、施皮尔贝格 Red Bull Ring、银石、斯帕、布达佩斯、赞德沃特、蒙扎、马德里、巴库 |
 | 美洲 | 迈阿密、蒙特利尔、奥斯汀、墨西哥城、圣保罗 Interlagos、拉斯维加斯 |
 
 每条赛道都依据真实轮廓生成，带有各自的长度、弯道数、宽度、缓冲区宽度、主题景观与光照氛围（如蒙扎的树林公园、新加坡与拉斯维加斯的夜景霓虹、斯帕的阿登森林阴雨、阿布扎比的黄昏码头等）。
 
 > 说明：F1 官方此前公布的 2026 赛历为 24 站，随后调整为 23 站（巴林大奖赛移师雪邦，沙特站取消）。为保证“全赛道”完整，游戏同时保留了原定 Sakhir 与 Jeddah 供自由选择，两条在菜单中标注为“经典”。
 
-![五灯起步](https://aka.doubaocdn.com/s/FS73Tta3se)
-![蒙扎追逐视角](https://aka.doubaocdn.com/s/kuko2jGtoR)
-![蒙扎座舱视角](https://aka.doubaocdn.com/s/l161svFKXq)
-![新加坡夜赛](https://aka.doubaocdn.com/s/wx2UUygOQ3)
-![拉斯维加斯夜赛](https://aka.doubaocdn.com/s/twgwVpyWV7)
+![五灯起步](https://aka.doubaocdn.com/s/fkjVREuPl1)
+![蒙扎追逐视角](https://aka.doubaocdn.com/s/rkkJopScFz)
+![蒙扎座舱视角](https://aka.doubaocdn.com/s/9zXYO6bKG5)
+![蒙扎座舱视角 · 转动方向盘入弯](https://aka.doubaocdn.com/s/jL1JEEb5os)
+![新加坡夜赛](https://aka.doubaocdn.com/s/BqhgnJEIvZ)
+![拉斯维加斯夜赛](https://aka.doubaocdn.com/s/oy4X7gJDgZ)
 
 <p>
-  <img src="https://aka.doubaocdn.com/s/RDs8xUkxtm" width="300" alt="手机端赛道选择">
-  <img src="https://aka.doubaocdn.com/s/JI2UwE1uQX" width="300" alt="手机端比赛画面">
+  <img src="https://aka.doubaocdn.com/s/aUjyf4jsmu" width="300" alt="手机端赛道选择">
+  <img src="https://aka.doubaocdn.com/s/ySN381wQzq" width="300" alt="手机端比赛画面">
+  <img src="https://aka.doubaocdn.com/s/biAiIxpgh9" width="300" alt="手机端座舱视角与方向盘控件">
 </p>
 
 ## 技术栈与构建
@@ -67,7 +71,7 @@
 - 渲染：Three.js r169（WebGL），自研赛道 / 环境 / 车辆程序化建模，无外部贴图与模型资源。
 - 音频：Web Audio API 实时合成引擎声、风噪、换挡、路肩颠簸与碰撞音效（无外部音频文件）。
 - 打包：源码采用模块化结构（`main.js` / `sim.js` / `track.js` / `environment.js` / `cars.js` / `audio.js` / `style.css`），由 esbuild 压缩为 IIFE 并内联 CSS、JS 与 25 条赛道数据，输出单个自包含的 `index.html`（约 0.95 MB）。
-- 自动化验证：Playwright 主流程回归 35 项全部通过（菜单筛选、选赛道、换涂装、起步、自动驾驶 25 秒 0 离轨、DRS / ERS、暂停、三档视角、复位、完整 GP 与 TA、结算、本地纪录、出界判罚、湿地、再战等）；25 条赛道逐条建场景 + 自动驾驶冒烟测试全部通过。
+- 自动化验证：Playwright 主流程回归 36 项全部通过（菜单筛选、选赛道、换涂装、起步、自动驾驶、DRS / ERS、暂停、三档视角与座舱方向盘 / 换挡灯 / 遥测屏、复位、完整 GP 与 TA、结算、本地纪录、出界判罚、湿地、再战等）；手机端方向盘拖拽 / 转向方向专项回归 9 项通过；25 条赛道逐条建场景 + 自动驾驶冒烟测试全部通过。
 
 ```
 index.html                 单文件可玩版本（由仓库 Pages 工作流获取并发布）
