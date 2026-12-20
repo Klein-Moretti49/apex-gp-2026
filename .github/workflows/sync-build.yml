@@ -1,3 +1,4 @@
+# Syncs the CDN-hosted single-file build and screenshots into the repo
 name: Sync playable build into repository
 
 on:
