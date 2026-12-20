@@ -1,4 +1,4 @@
-name: Sync playable build into repository  # landscape cockpit + docked map + live timing (v4)
+name: Sync playable build into repository  # broadcast HUD + steering assist (v5)
 
 on:
   push:
@@ -18,7 +18,7 @@ jobs:
       - name: Fetch single-file build and screenshots
         run: |
           set -euo pipefail
-          curl -fsSL --retry 5 --retry-delay 3 --retry-all-errors "https://aka.doubaocdn.com/s/vTEwnNTPFC" -o index.html
+          curl -fsSL --retry 5 --retry-delay 3 --retry-all-errors "https://aka.doubaocdn.com/s/X6VUPNSTBC" -o index.html
           test "$(wc -c < index.html)" -gt 900000
           mkdir -p screenshots
           curl -fsSL --retry 5 --retry-delay 3 --retry-all-errors "https://aka.doubaocdn.com/s/IoQPtxoxok" -o screenshots/menu_1440.png
@@ -40,13 +40,13 @@ jobs:
           curl -fsSL --retry 5 --retry-delay 3 --retry-all-errors "https://aka.doubaocdn.com/s/P7UVVMhJUt" -o screenshots/mobile_grid_bigmap.png
           curl -fsSL --retry 5 --retry-delay 3 --retry-all-errors "https://aka.doubaocdn.com/s/0yMAldaA8t" -o screenshots/mobile_line_chase.png
           curl -fsSL --retry 5 --retry-delay 3 --retry-all-errors "https://aka.doubaocdn.com/s/6m4bIEisL6" -o screenshots/mobile_bigmap.png
-          curl -fsSL --retry 5 --retry-delay 3 --retry-all-errors "https://aka.doubaocdn.com/s/BK5KLIemOy" -o screenshots/landscape_race.png
-          curl -fsSL --retry 5 --retry-delay 3 --retry-all-errors "https://aka.doubaocdn.com/s/0lyaovdg53" -o screenshots/landscape_cockpit.png
-          curl -fsSL --retry 5 --retry-delay 3 --retry-all-errors "https://aka.doubaocdn.com/s/Ruoe8BOvZl" -o screenshots/landscape_purple_lap.png
-          curl -fsSL --retry 5 --retry-delay 3 --retry-all-errors "https://aka.doubaocdn.com/s/ApcrexaYqv" -o screenshots/landscape_purple_sector.png
-          curl -fsSL --retry 5 --retry-delay 3 --retry-all-errors "https://aka.doubaocdn.com/s/ig37aRxxgI" -o screenshots/landscape_monaco.png
-          curl -fsSL --retry 5 --retry-delay 3 --retry-all-errors "https://aka.doubaocdn.com/s/qTVfu14qL4" -o screenshots/desk_purple_sector.png
-          curl -fsSL --retry 5 --retry-delay 3 --retry-all-errors "https://aka.doubaocdn.com/s/DFYc7auScP" -o screenshots/desk_live_tower.png
+          curl -fsSL --retry 5 --retry-delay 3 --retry-all-errors "https://aka.doubaocdn.com/s/7ynl8rJ94d" -o screenshots/landscape_race.png
+          curl -fsSL --retry 5 --retry-delay 3 --retry-all-errors "https://aka.doubaocdn.com/s/9W8IA1EPYY" -o screenshots/landscape_brake.png
+          curl -fsSL --retry 5 --retry-delay 3 --retry-all-errors "https://aka.doubaocdn.com/s/5nBvK2A0Im" -o screenshots/landscape_cockpit.png
+          curl -fsSL --retry 5 --retry-delay 3 --retry-all-errors "https://aka.doubaocdn.com/s/dECwdhV5DC" -o screenshots/landscape_purple_lap.png
+          curl -fsSL --retry 5 --retry-delay 3 --retry-all-errors "https://aka.doubaocdn.com/s/wTQ7svsZ77" -o screenshots/desk_broadcast_race.png
+          curl -fsSL --retry 5 --retry-delay 3 --retry-all-errors "https://aka.doubaocdn.com/s/ApudEKBtUV" -o screenshots/desk_broadcast_brake.png
+          curl -fsSL --retry 5 --retry-delay 3 --retry-all-errors "https://aka.doubaocdn.com/s/T0lmJbjqER" -o screenshots/desk_broadcast_cockpit.png
           curl -fsSL --retry 5 --retry-delay 3 --retry-all-errors "https://aka.doubaocdn.com/s/JVKeHJsvHX" -o screenshots/portrait_rotate_hint.png
           curl -fsSL --retry 5 --retry-delay 3 --retry-all-errors "https://aka.doubaocdn.com/s/b4R4GPYW3y" -o screenshots/portrait_menu_landbtn.png
           ls -la index.html screenshots
